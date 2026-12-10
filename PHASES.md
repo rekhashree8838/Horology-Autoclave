@@ -11,7 +11,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 7: Steam Valves & Interactive Cycling Mechanics
 - [x] Phase 8: Pressure Thermodynamics & Safe Pressure Band Logic
 - [x] Phase 9: Steam Beam Emitter & Raycasting Architecture
-- [ ] Phase 10: 45-Degree Rotating Mirror Panels
+- [x] Phase 10: 45-Degree Rotating Mirror Panels
 - [ ] Phase 11: Mirror Toggle Switches & Beam Reflection Physics
 - [ ] Phase 12: Slipping Mainspring Coils
 - [ ] Phase 13: Sprite & Hitbox Collision Detection
