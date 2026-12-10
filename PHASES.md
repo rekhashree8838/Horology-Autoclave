@@ -26,7 +26,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 22: Title Screen Overlay & Animated Watchwork Demo
 - [x] Phase 23: Interactive Tutorial Prompts
 - [x] Phase 24: Pause Menu & Quick-Restart
-- [ ] Phase 25: Stage Clear Tally & Rating
+- [x] Phase 25: Stage Clear Tally & Rating
 - [ ] Phase 26: Game Over Screen & Telemetry
 - [ ] Phase 27: Screen Shake, Hit-Stop & Micro-Juice
 - [ ] Phase 28: Input Buffering & Edge-Case Polish
