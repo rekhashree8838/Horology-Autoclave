@@ -6,7 +6,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 2: Core State Machine & Custom State Variables
 - [x] Phase 3: Pocketwatch Interior Arena & Gear Backdrop Rendering
 - [x] Phase 4: Player Avatar & Movement Physics
-- [ ] Phase 5: Escapement-Pallet Autoclave Core Mechanism
+- [x] Phase 5: Escapement-Pallet Autoclave Core Mechanism
 - [ ] Phase 6: Sealed Sterilization Trays & Slot Placement
 - [ ] Phase 7: Steam Valves & Interactive Cycling Mechanics
 - [ ] Phase 8: Pressure Thermodynamics & Safe Pressure Band Logic
