@@ -13,7 +13,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 9: Steam Beam Emitter & Raycasting Architecture
 - [x] Phase 10: 45-Degree Rotating Mirror Panels
 - [x] Phase 11: Mirror Toggle Switches & Beam Reflection Physics
-- [ ] Phase 12: Slipping Mainspring Coils
+- [x] Phase 12: Slipping Mainspring Coils
 - [ ] Phase 13: Sprite & Hitbox Collision Detection
 - [ ] Phase 14: Damage, Invulnerability & Pressure Blowout
 - [ ] Phase 15: Particle Effects
