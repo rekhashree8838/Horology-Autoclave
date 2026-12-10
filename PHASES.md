@@ -5,7 +5,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 1: Project Setup & Single-Screen HTML5 Canvas Boilerplate
 - [x] Phase 2: Core State Machine & Custom State Variables
 - [x] Phase 3: Pocketwatch Interior Arena & Gear Backdrop Rendering
-- [ ] Phase 4: Player Avatar & Movement Physics
+- [x] Phase 4: Player Avatar & Movement Physics
 - [ ] Phase 5: Escapement-Pallet Autoclave Core Mechanism
 - [ ] Phase 6: Sealed Sterilization Trays & Slot Placement
 - [ ] Phase 7: Steam Valves & Interactive Cycling Mechanics
