@@ -19,7 +19,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 15: Particle Effects
 - [x] Phase 16: Diegetic & Top-Bar HUD Feedback
 - [x] Phase 17: Procedural Web Audio Synthesizer
-- [ ] Phase 18: Interactive Visual Conduit & Target Indicators
+- [x] Phase 18: Interactive Visual Conduit & Target Indicators
 - [ ] Phase 19: Multi-Stage Level Architecture
 - [ ] Phase 20: Stage 1-2 Onboarding & Valve-Mirror Synergies
 - [ ] Phase 21: Stage 3-5 Escalation
