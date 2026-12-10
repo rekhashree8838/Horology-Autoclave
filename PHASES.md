@@ -29,6 +29,6 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 25: Stage Clear Tally & Rating
 - [x] Phase 26: Game Over Screen & Telemetry
 - [x] Phase 27: Screen Shake, Hit-Stop & Micro-Juice
-- [ ] Phase 28: Input Buffering & Edge-Case Polish
+- [x] Phase 28: Input Buffering & Edge-Case Polish
 - [ ] Phase 29: Canvas Resolution Scaling
 - [ ] Phase 30: Final Consolidation & Audit
