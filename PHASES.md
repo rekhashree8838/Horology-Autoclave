@@ -15,7 +15,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 11: Mirror Toggle Switches & Beam Reflection Physics
 - [x] Phase 12: Slipping Mainspring Coils
 - [x] Phase 13: Sprite & Hitbox Collision Detection
-- [ ] Phase 14: Damage, Invulnerability & Pressure Blowout
+- [x] Phase 14: Damage, Invulnerability & Pressure Blowout
 - [ ] Phase 15: Particle Effects
 - [ ] Phase 16: Diegetic & Top-Bar HUD Feedback
 - [ ] Phase 17: Procedural Web Audio Synthesizer
