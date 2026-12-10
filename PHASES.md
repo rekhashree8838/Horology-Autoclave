@@ -22,7 +22,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 18: Interactive Visual Conduit & Target Indicators
 - [x] Phase 19: Multi-Stage Level Architecture
 - [x] Phase 20: Stage 1-2 Onboarding & Valve-Mirror Synergies
-- [ ] Phase 21: Stage 3-5 Escalation
+- [x] Phase 21: Stage 3-5 Escalation
 - [ ] Phase 22: Title Screen Overlay & Animated Watchwork Demo
 - [ ] Phase 23: Interactive Tutorial Prompts
 - [ ] Phase 24: Pause Menu & Quick-Restart
