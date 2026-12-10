@@ -17,7 +17,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 13: Sprite & Hitbox Collision Detection
 - [x] Phase 14: Damage, Invulnerability & Pressure Blowout
 - [x] Phase 15: Particle Effects
-- [ ] Phase 16: Diegetic & Top-Bar HUD Feedback
+- [x] Phase 16: Diegetic & Top-Bar HUD Feedback
 - [ ] Phase 17: Procedural Web Audio Synthesizer
 - [ ] Phase 18: Interactive Visual Conduit & Target Indicators
 - [ ] Phase 19: Multi-Stage Level Architecture
