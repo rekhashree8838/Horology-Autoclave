@@ -14,7 +14,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 10: 45-Degree Rotating Mirror Panels
 - [x] Phase 11: Mirror Toggle Switches & Beam Reflection Physics
 - [x] Phase 12: Slipping Mainspring Coils
-- [ ] Phase 13: Sprite & Hitbox Collision Detection
+- [x] Phase 13: Sprite & Hitbox Collision Detection
 - [ ] Phase 14: Damage, Invulnerability & Pressure Blowout
 - [ ] Phase 15: Particle Effects
 - [ ] Phase 16: Diegetic & Top-Bar HUD Feedback
