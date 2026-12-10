@@ -8,7 +8,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 4: Player Avatar & Movement Physics
 - [x] Phase 5: Escapement-Pallet Autoclave Core Mechanism
 - [x] Phase 6: Sealed Sterilization Trays & Slot Placement
-- [ ] Phase 7: Steam Valves & Interactive Cycling Mechanics
+- [x] Phase 7: Steam Valves & Interactive Cycling Mechanics
 - [ ] Phase 8: Pressure Thermodynamics & Safe Pressure Band Logic
 - [ ] Phase 9: Steam Beam Emitter & Raycasting Architecture
 - [ ] Phase 10: 45-Degree Rotating Mirror Panels
