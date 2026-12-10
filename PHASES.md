@@ -27,7 +27,7 @@ The game is delivered as a single self-contained `index.html`.
 - [x] Phase 23: Interactive Tutorial Prompts
 - [x] Phase 24: Pause Menu & Quick-Restart
 - [x] Phase 25: Stage Clear Tally & Rating
-- [ ] Phase 26: Game Over Screen & Telemetry
+- [x] Phase 26: Game Over Screen & Telemetry
 - [ ] Phase 27: Screen Shake, Hit-Stop & Micro-Juice
 - [ ] Phase 28: Input Buffering & Edge-Case Polish
 - [ ] Phase 29: Canvas Resolution Scaling
